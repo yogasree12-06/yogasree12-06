@@ -4,7 +4,7 @@
 - 👩‍💻 Developer passionate about building interactive, scalable, and user-centric applications.
 - 📫 How to reach me: [ryogasree2006@gmail.com](mailto:ryogasree2006@gmail.com)
 - 📱 Crafted [StudyFlow](https://github.com/yogasree12-06/studyflow) and [Study-Planner](https://github.com/yogasree12-06/Study-Planner) to streamline student learning schedules and boost daily productivity.
-- ⭐ Built projects like [Healthcare-appointment](https://github.com/yogasree12-06/Healthcare-appointment), [Task Management](https://github.com/yogasree12-06/Task_Management), and [Quiz Game](https://github.com/yogasree12-06/Quiz_game).
+- ⭐ Built projects like [Task Management](https://github.com/yogasree12-06/Task_Management), and [Quiz Game](https://github.com/yogasree12-06/Quiz_game).
 - 🔗 Open for tech discussions, open-source collaborations, and exciting opportunities. Let's connect!
 - 🚀 Development sparked my coding passion—now it's a lifelong affair! Dive into my digital journey in my [Portfolio](https://yogarajendran.neocities.org/Portfolio/profolio)! 💻❤️
 
